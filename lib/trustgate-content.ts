@@ -2,6 +2,7 @@ export const REPOSITORY_URL = 'https://github.com/mja2001/TrustGate402'
 
 export const navItems = [
   { href: '#problem', label: 'Problem' },
+  { href: '#features', label: 'Features' },
   { href: '#handshake', label: 'Handshake' },
   { href: '#architecture', label: 'Architecture' },
   { href: '#developers', label: 'Developers' },
@@ -120,6 +121,39 @@ export const handshakeSteps: HandshakeStep[] = [
         { kind: 'note', text: 'not reached: no payment challenge was issued' },
       ],
     },
+  },
+]
+
+export const features = [
+  {
+    title: 'Drop-in gating middleware',
+    tag: '@trustgate402/core',
+    body: 'Wrap any Express API, A2A endpoint, or MCP tool with one call. Policies cover human-backed status, minimum age, jurisdiction, and spend caps.',
+  },
+  {
+    title: 'Zero-PII identity checks',
+    tag: 'Concordium ID',
+    body: 'The gateway verifies zero-knowledge predicates. Merchants learn that a predicate holds, and never receive the underlying identity data.',
+  },
+  {
+    title: 'Accountable agent cards',
+    tag: 'ERC-8004 / CIS-8004',
+    body: 'Agent cards link to Concordium owner commitments, so every agent traces back to a verifiable, accountable owner.',
+  },
+  {
+    title: 'Per-call micropayments',
+    tag: 'x402',
+    body: 'HTTP 402 challenges settle each call through @x402/concordium, with sponsored gas so agents can pay without friction.',
+  },
+  {
+    title: 'Protocol trace inspector',
+    tag: 'apps/web',
+    body: 'The Studio shows every request, check, and response in order, so operators can see exactly why a call was allowed or dropped.',
+  },
+  {
+    title: 'Accountability audit ledger',
+    tag: 'Live ledger',
+    body: 'Each verified call is appended to a live audit ledger tied to its agent card, giving regulators and merchants a record to review.',
   },
 ]
 
