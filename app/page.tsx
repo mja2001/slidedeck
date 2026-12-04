@@ -1,5 +1,6 @@
 import { ArchitectureSection } from '@/components/architecture-section'
 import { DeveloperSection } from '@/components/developer-section'
+import { FeaturesSection } from '@/components/features-section'
 import { HandshakeSection } from '@/components/handshake-section'
 import { HeroSection } from '@/components/hero-section'
 import { ProblemSection } from '@/components/problem-section'
@@ -14,6 +15,7 @@ export default function Page() {
       <main className="flex flex-1 flex-col">
         <HeroSection />
         <ProblemSection />
+        <FeaturesSection />
         <HandshakeSection />
         <ArchitectureSection />
         <DeveloperSection />
